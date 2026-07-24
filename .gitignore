@@ -1,0 +1,38 @@
+# --- Large audio dataset: 5.9 GB of field recordings, many files >100 MB ---
+# GitHub rejects any file over 100 MB. Do NOT commit this; use Git LFS,
+# Zenodo, or an external host if you want to share the raw recordings.
+wet_season_data/
+*.wav
+
+# --- Android / Gradle ---
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.keystore
+*.jks
+captures/
+.externalNativeBuild/
+.cxx/
+
+# --- Python (analysis/) ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# --- IDE / tooling ---
+.idea/
+*.iml
+.vscode/
+.claude/
+
+# --- OS junk ---
+desktop.ini
+Thumbs.db
+.DS_Store
+*.log

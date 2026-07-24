@@ -1,0 +1,291 @@
+{
+  "_note": "Neotropical forest understory birds, Panama / lower Central America. Descriptions are field-guide style summaries.",
+  "species": {
+    "Bicolored Antbird": {
+      "scientific_name": "Gymnopithys bicolor",
+      "family": "Thamnophilidae (antbirds)",
+      "length_cm": 14,
+      "habitat": "Wet lowland and foothill forest understory; closely tied to swarms of army ants in Panama and surrounding Neotropics.",
+      "voice": "A clear, plaintive series of whistled notes that descends and slows toward the end; also harsh chatters when defending a swarm.",
+      "behavior": "Obligate army-ant follower. Clings to vertical stems at ant swarms and snatches arthropods flushed by the ants. Often the most aggressive species at a swarm in its range.",
+      "range": "Honduras south to western Ecuador and northern Colombia, including the Panama lowlands.",
+      "iucn_status": "Least Concern",
+      "fact": "Where army ants are absent, Bicolored Antbirds wander silently and rarely vocalise — they essentially live off the ants."
+    },
+    "Black-crowned Antshrike": {
+      "scientific_name": "Thamnophilus atrinucha",
+      "family": "Thamnophilidae (antbirds)",
+      "length_cm": 15,
+      "habitat": "Lowland evergreen and second-growth forest, often along edges and gaps.",
+      "voice": "An accelerating series of nasal notes that runs into a hollow rattle at the end ('kuh kuh-kuh-kuh-krrrrrr').",
+      "behavior": "Pairs forage at mid-levels and join mixed-species flocks. Males are slate-grey with a black crown; females are warm brown.",
+      "range": "From Belize and southern Mexico through Central America to northwestern South America.",
+      "iucn_status": "Least Concern",
+      "fact": "Formerly lumped with the South American Western Slaty Antshrike; split based on plumage and voice differences."
+    },
+    "Black-faced Antthrush": {
+      "scientific_name": "Formicarius analis",
+      "family": "Formicariidae (antthrushes)",
+      "length_cm": 18,
+      "habitat": "Floor of humid lowland forest; uses leaf litter on flat or gently sloping terrain.",
+      "voice": "A clear, evenly-spaced series of mellow whistles, usually three notes — a hoot followed by two slightly lower notes ('whoo, hoo, hoo').",
+      "behavior": "Walks the forest floor with tail cocked, chicken-like, picking through leaf litter for insects. Heard far more often than seen.",
+      "range": "Southern Mexico through Amazonia to Bolivia and northern Argentina.",
+      "iucn_status": "Least Concern",
+      "fact": "The Panama subspecies (panamensis) has a slightly different song from southern populations and may represent a distinct species."
+    },
+    "Brownish Twistwing": {
+      "scientific_name": "Cnipodectes subbrunneus",
+      "family": "Tyrannidae (tyrant flycatchers)",
+      "length_cm": 16,
+      "habitat": "Understory of humid lowland forest, often near tangles and treefall gaps.",
+      "voice": "An odd, abrupt 'pweep!' or sneeze-like call given at long intervals.",
+      "behavior": "Sits motionless in the understory, then sallies for insects. Males perform a mechanical wing snap during display.",
+      "range": "Eastern Panama south through Amazonia.",
+      "iucn_status": "Least Concern",
+      "fact": "The name 'twistwing' refers to the twisted outer primary feathers of adult males, which produce the mechanical snap during courtship."
+    },
+    "Buff-throated Foliage-gleaner": {
+      "scientific_name": "Automolus ochrolaemus",
+      "family": "Furnariidae (ovenbirds)",
+      "length_cm": 19,
+      "habitat": "Lowland and foothill forest understory; favours vine tangles and dense second growth.",
+      "voice": "A loud, harsh, accelerating chatter that often descends in pitch; sounds like a scolding ratchet.",
+      "behavior": "Methodically inspects dead-leaf clusters trapped in vines, prying them apart for hidden insects. Joins mixed flocks.",
+      "range": "Southern Mexico to western Ecuador and Amazonian Brazil.",
+      "iucn_status": "Least Concern",
+      "fact": "Specialises in 'dead-leaf foraging' — its strong bill and stiff tail let it work suspended leaf clumps that few other birds exploit."
+    },
+    "Checker-throated Stipplethroat": {
+      "scientific_name": "Epinecrophylla fulviventris",
+      "family": "Thamnophilidae (antbirds)",
+      "length_cm": 10,
+      "habitat": "Lowland rainforest understory; loves dead-leaf clusters hung in vines.",
+      "voice": "A short, high, whistled phrase of 4-6 notes, often the second note slightly higher.",
+      "behavior": "A small, active antwren that probes hanging dead leaves; a core member of understory mixed-species flocks.",
+      "range": "Honduras south to northwestern Ecuador.",
+      "iucn_status": "Least Concern",
+      "fact": "Recently moved from genus Myrmotherula to Epinecrophylla based on genetic work; the 'stipplethroat' group are dead-leaf specialists."
+    },
+    "Chestnut-backed Antbird": {
+      "scientific_name": "Poliocrania exsul",
+      "family": "Thamnophilidae (antbirds)",
+      "length_cm": 14,
+      "habitat": "Dense understory and second growth of humid lowland forest; favours treefall gaps and stream edges.",
+      "voice": "Two clear, evenly-pitched whistled notes ('peeer-peeer'), the second sometimes slightly lower; pairs often duet.",
+      "behavior": "Skulks low in dense cover. Bare blue skin around the eye is a useful field mark.",
+      "range": "Eastern Honduras to western Ecuador.",
+      "iucn_status": "Least Concern",
+      "fact": "Pairs hold permanent territories year-round and answer playback aggressively, making them one of the easier antbirds to lure into view."
+    },
+    "Cocoa Woodcreeper": {
+      "scientific_name": "Xiphorhynchus susurrans",
+      "family": "Furnariidae (woodcreepers)",
+      "length_cm": 22,
+      "habitat": "Lowland forest, edges, and shaded plantations.",
+      "voice": "A loud, descending series of clear whistles, often delivered at dawn from a high perch; somewhat laughing in cadence.",
+      "behavior": "Hitches up tree trunks like a giant brown nuthatch, probing bark crevices. Regularly joins army-ant swarms.",
+      "range": "Guatemala south through Panama and northern South America.",
+      "iucn_status": "Least Concern",
+      "fact": "The genus name Xiphorhynchus means 'sword-billed' — referring to the long, slightly decurved bill used to extract prey from bark."
+    },
+    "Fasciated Antshrike": {
+      "scientific_name": "Cymbilaimus lineatus",
+      "family": "Thamnophilidae (antbirds)",
+      "length_cm": 17,
+      "habitat": "Mid-storey to subcanopy of humid lowland forest and edges; favours vine tangles.",
+      "voice": "A series of 4-6 mellow, evenly-spaced whistles, slightly descending, with a slightly questioning rise on the last note.",
+      "behavior": "Pairs work vine tangles and dense foliage at mid-levels. Males are barred black-and-white all over; the red eye is striking.",
+      "range": "Honduras through Amazonia to Bolivia.",
+      "iucn_status": "Least Concern",
+      "fact": "One of the few antbirds with bold black-and-white barring; the heavy hooked bill is shrike-like, hence 'antshrike'."
+    },
+    "Golden-crowned Spadebill": {
+      "scientific_name": "Platyrinchus coronatus",
+      "family": "Tyrannidae (tyrant flycatchers)",
+      "length_cm": 9,
+      "habitat": "Understory of humid lowland forest with relatively open lower levels.",
+      "voice": "A high, thin, insect-like trill that rises slightly then fades; very easy to overlook.",
+      "behavior": "A tiny, big-headed flycatcher that sits motionless on horizontal twigs and sallies straight up to leaf undersides.",
+      "range": "Honduras south to Amazonia.",
+      "iucn_status": "Least Concern",
+      "fact": "The exceptionally broad, flat bill (the 'spade') is an adaptation for grabbing insects from leaf undersides during upward sallies."
+    },
+    "Grey-headed Tanager": {
+      "scientific_name": "Eucometis penicillata",
+      "family": "Thraupidae (tanagers)",
+      "length_cm": 17,
+      "habitat": "Mid-storey and understory of humid lowland forest and edges; often near streams.",
+      "voice": "An excited, sputtering series of chips and squeaky notes, often given in chorus at army-ant swarms.",
+      "behavior": "A regular attendant of army-ant swarms, where it sallies for insects flushed by the ants. Olive above with a grey head and short crest.",
+      "range": "Southern Mexico through northern South America to northern Argentina.",
+      "iucn_status": "Least Concern",
+      "fact": "Unlike most tanagers, which are mostly fruit-eating, Grey-headed Tanager is primarily insectivorous and behaves much like an antbird at ant swarms."
+    },
+    "Northern Barred Woodcreeper": {
+      "scientific_name": "Dendrocolaptes sanctithomae",
+      "family": "Furnariidae (woodcreepers)",
+      "length_cm": 26,
+      "habitat": "Lowland and foothill forest.",
+      "voice": "A long, slow series of clear whistled notes that climbs and then drops at the end; carries far through the forest.",
+      "behavior": "A large woodcreeper that hitches up trunks methodically and often attends army-ant swarms. The fine barring on the underparts is diagnostic.",
+      "range": "Southern Mexico to northwestern Ecuador.",
+      "iucn_status": "Least Concern",
+      "fact": "One of the most dependable ant-swarm followers in Central America, often the first species to arrive at a new swarm."
+    },
+    "Olivaceous Flatbill": {
+      "scientific_name": "Rhynchocyclus olivaceus",
+      "family": "Tyrannidae (tyrant flycatchers)",
+      "length_cm": 15,
+      "habitat": "Lowland forest understory and mid-storey.",
+      "voice": "A weak, rough, slightly burry note repeated at long intervals; easy to miss.",
+      "behavior": "Sits quietly at mid-levels then sallies for insects. The very broad, flat bill is the best field mark.",
+      "range": "Eastern Panama south through Amazonia.",
+      "iucn_status": "Least Concern",
+      "fact": "Builds a pendulous, retort-shaped nest with the entrance tube hanging down — often suspended over water or trails to deter predators."
+    },
+    "Plain Xenops": {
+      "scientific_name": "Xenops minutus",
+      "family": "Furnariidae (ovenbirds)",
+      "length_cm": 12,
+      "habitat": "Lowland and foothill forest, edges, second growth.",
+      "voice": "A high, thin, accelerating trill that drops at the end.",
+      "behavior": "Tiny brown bird that creeps along small branches and twigs, often upside-down, prying into bark and pithy stems.",
+      "range": "Southern Mexico to Amazonia.",
+      "iucn_status": "Least Concern",
+      "fact": "Unlike its relatives the woodcreepers, Plain Xenops works horizontal twigs in all orientations — including hanging beneath them, nuthatch-style."
+    },
+    "Plain-brown Woodcreeper": {
+      "scientific_name": "Dendrocincla fuliginosa",
+      "family": "Furnariidae (woodcreepers)",
+      "length_cm": 21,
+      "habitat": "Lowland and foothill forest.",
+      "voice": "A long, slightly descending, slightly wavering whining trill; also harsh chatters at ant swarms.",
+      "behavior": "Plain-coloured, with a contrasting dark eye-stripe and pale throat. An obligate ant-swarm follower in much of its range.",
+      "range": "Honduras to Amazonia and southeastern Brazil.",
+      "iucn_status": "Least Concern",
+      "fact": "Where army ants are absent it is mostly silent and inconspicuous; at a swarm it becomes vocal and aggressive."
+    },
+    "Scaly-throated Leaftosser": {
+      "scientific_name": "Sclerurus guatemalensis",
+      "family": "Furnariidae (ovenbirds)",
+      "length_cm": 17,
+      "habitat": "Floor of humid lowland and foothill forest.",
+      "voice": "A loud, ringing, sharply-rising whistle followed by a slurred descending phrase; striking and far-carrying.",
+      "behavior": "Hops on the forest floor and flips dead leaves aside with a sideways flick of the bill, looking for invertebrates underneath.",
+      "range": "Southern Mexico to northwestern Ecuador.",
+      "iucn_status": "Least Concern",
+      "fact": "The 'leaftosser' name is literal — feeding birds toss leaves up to 20 cm aside in their search, often leaving a tell-tale disturbed patch of forest floor."
+    },
+    "Song Wren": {
+      "scientific_name": "Cyphorhinus phaeocephalus",
+      "family": "Troglodytidae (wrens)",
+      "length_cm": 13,
+      "habitat": "Dense understory of humid lowland forest, especially near streams and treefall gaps.",
+      "voice": "An extraordinary, organ-like series of pure liquid whistles interspersed with harsh chuckles — among the most beautiful bird songs in the Neotropics.",
+      "behavior": "Family groups forage on or near the ground, often tossing leaves. The bare blue facial skin is distinctive.",
+      "range": "Eastern Honduras to western Ecuador.",
+      "iucn_status": "Least Concern",
+      "fact": "The song is so musically complex it has been studied as a model for vocal learning; phrases are often delivered as duets by mated pairs."
+    },
+    "Southern Bentbill": {
+      "scientific_name": "Oncostoma olivaceum",
+      "family": "Tyrannidae (tyrant flycatchers)",
+      "length_cm": 10,
+      "habitat": "Lowland forest edges, second growth, and shaded gardens.",
+      "voice": "A short, rolling, trilled 'brrrr' or 'prrrt', often repeated at intervals.",
+      "behavior": "Tiny, big-headed flycatcher with a strongly downcurved bill — the diagnostic 'bent bill'. Forages by sallying for small insects.",
+      "range": "Eastern Panama and northwestern Colombia.",
+      "iucn_status": "Least Concern",
+      "fact": "The bill is so strongly bent down that the species was once placed in its own family; the bend may help glean prey from leaf undersides."
+    },
+    "Spot-crowned Antvireo": {
+      "scientific_name": "Dysithamnus puncticeps",
+      "family": "Thamnophilidae (antbirds)",
+      "length_cm": 11,
+      "habitat": "Mid-storey of humid lowland and foothill forest.",
+      "voice": "A short, even series of soft whistled notes that accelerates and drops slightly at the end.",
+      "behavior": "Pairs join mixed flocks at mid-levels. Compact, vireo-shaped antbird with fine white spots on the dark crown of the male.",
+      "range": "Costa Rica to western Ecuador.",
+      "iucn_status": "Least Concern",
+      "fact": "Antvireos look so vireo-like that early ornithologists placed them in the vireo family before voice and anatomy revealed they are true antbirds."
+    },
+    "Spotted Antbird": {
+      "scientific_name": "Hylophylax naevioides",
+      "family": "Thamnophilidae (antbirds)",
+      "length_cm": 11,
+      "habitat": "Understory of humid lowland forest.",
+      "voice": "A clear, rising-then-falling series of whistled notes, sometimes ending with a slight trill; the rhythm is unhurried.",
+      "behavior": "A small, beautifully patterned antbird (black scaling on a rusty back, spotted underparts in the male). Regularly attends army-ant swarms.",
+      "range": "Eastern Honduras to northwestern Ecuador.",
+      "iucn_status": "Least Concern",
+      "fact": "Famous from decades of long-term study on Barro Colorado Island, Panama — one of the best-studied Neotropical antbirds in the world."
+    },
+    "Streak-chested Antpitta": {
+      "scientific_name": "Hylopezus perspicillatus",
+      "family": "Grallariidae (antpittas)",
+      "length_cm": 14,
+      "habitat": "Floor of humid lowland and foothill forest with relatively open undergrowth.",
+      "voice": "A series of five to seven mellow, slightly rising whistled notes ('hoo hoo hoo hoo hoo'); ventriloquial and hard to track.",
+      "behavior": "A round, almost tail-less bird that hops a few steps then freezes upright, peering for prey. Notoriously hard to see.",
+      "range": "Eastern Honduras to western Ecuador.",
+      "iucn_status": "Least Concern",
+      "fact": "Despite the name, antpittas rarely follow ant swarms; they forage independently on the forest floor."
+    },
+    "Tawny-faced Gnatwren": {
+      "scientific_name": "Microbates cinereiventris",
+      "family": "Polioptilidae (gnatcatchers and gnatwrens)",
+      "length_cm": 10,
+      "habitat": "Dense understory of humid lowland forest.",
+      "voice": "A high, thin, slightly wavering whistled note, often given as the first hint of a passing flock.",
+      "behavior": "Tiny, short-tailed bird that hops energetically through low foliage. The contrasting tawny face and black moustache are striking up close.",
+      "range": "Nicaragua to Amazonia.",
+      "iucn_status": "Least Concern",
+      "fact": "Gnatwrens are not wrens at all — they are tiny relatives of gnatcatchers, distinguished by long bills and short, often cocked tails."
+    },
+    "Trilling Gnatwren": {
+      "scientific_name": "Ramphocaenus melanurus",
+      "family": "Polioptilidae (gnatcatchers and gnatwrens)",
+      "length_cm": 11,
+      "habitat": "Vine tangles and dense second growth at forest edges and gaps; also primary forest understory.",
+      "voice": "A long, even, musical trill on one pitch, lasting two seconds or more — diagnostic.",
+      "behavior": "Long-billed, long-tailed sprite that works dense tangles. Pairs duet, with one bird trilling on each pitch.",
+      "range": "Southern Mexico to Amazonia.",
+      "iucn_status": "Least Concern",
+      "fact": "The trill is so even and sustained that it can be confused with insect sound; recording at slow speed reveals the discrete whistled notes that compose it."
+    },
+    "White-breasted Wood Wren": {
+      "scientific_name": "Henicorhina leucosticta",
+      "family": "Troglodytidae (wrens)",
+      "length_cm": 10,
+      "habitat": "Dense lowland and foothill forest understory.",
+      "voice": "A loud, ringing series of whistled phrases, each phrase repeated several times before changing; pairs duet rapidly.",
+      "behavior": "Tiny, short-tailed wren that skulks low in dense cover. Heard constantly, seen with difficulty.",
+      "range": "Southern Mexico to northern South America.",
+      "iucn_status": "Least Concern",
+      "fact": "Pair duets are so tightly synchronised that the two birds sound like a single individual — used to test theories of motor coordination in birds."
+    },
+    "White-flanked Antwren": {
+      "scientific_name": "Myrmotherula axillaris",
+      "family": "Thamnophilidae (antbirds)",
+      "length_cm": 10,
+      "habitat": "Lowland forest understory and edges.",
+      "voice": "A short, slightly accelerating series of clear notes that drops slightly at the end.",
+      "behavior": "A small, very active antwren; pairs are core members of mixed flocks at low to mid levels. The white flank tufts flash when the male displays.",
+      "range": "Honduras to Amazonia.",
+      "iucn_status": "Least Concern",
+      "fact": "Males flash the white axillary (armpit) tufts during territorial encounters — a signal usually hidden when the wings are folded."
+    },
+    "White-whiskered Puffbird": {
+      "scientific_name": "Malacoptila panamensis",
+      "family": "Bucconidae (puffbirds)",
+      "length_cm": 19,
+      "habitat": "Lowland and foothill forest understory and second growth.",
+      "voice": "A very high, thin, drawn-out whistle, often barely audible from more than a few metres; easy to overlook.",
+      "behavior": "Sits motionless on a low perch for long periods, then sallies abruptly to grab a large insect or small vertebrate. The puffy, whiskered face is distinctive.",
+      "range": "Southern Mexico to western Ecuador.",
+      "iucn_status": "Least Concern",
+      "fact": "Puffbirds are sometimes called 'sleeper birds' by Spanish-speaking guides because of their habit of sitting still for very long periods."
+    }
+  }
+}

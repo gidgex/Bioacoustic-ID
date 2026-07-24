@@ -1,0 +1,161 @@
+{
+  "count": 26,
+  "species": [
+    {
+      "common_name": "Bicolored Antbird",
+      "scientific_name": "Gymnopithys bicolor",
+      "sample_windows": 29,
+      "skipped_windows": 1
+    },
+    {
+      "common_name": "Black-crowned Antshrike",
+      "scientific_name": "Thamnophilus atrinucha",
+      "sample_windows": 6,
+      "skipped_windows": 5
+    },
+    {
+      "common_name": "Black-faced Antthrush",
+      "scientific_name": "Formicarius analis",
+      "sample_windows": 28,
+      "skipped_windows": 14
+    },
+    {
+      "common_name": "Brownish Twistwing",
+      "scientific_name": "Cnipodectes subbrunneus",
+      "sample_windows": 4,
+      "skipped_windows": 3
+    },
+    {
+      "common_name": "Buff-throated Foliage-gleaner",
+      "scientific_name": "Automolus ochrolaemus",
+      "sample_windows": 28,
+      "skipped_windows": 0
+    },
+    {
+      "common_name": "Checker-throated Stipplethroat",
+      "scientific_name": "Epinecrophylla fulviventris",
+      "sample_windows": 45,
+      "skipped_windows": 0
+    },
+    {
+      "common_name": "Chestnut-backed Antbird",
+      "scientific_name": "Poliocrania exsul",
+      "sample_windows": 32,
+      "skipped_windows": 3
+    },
+    {
+      "common_name": "Cocoa Woodcreeper",
+      "scientific_name": "Xiphorhynchus susurrans",
+      "sample_windows": 8,
+      "skipped_windows": 7
+    },
+    {
+      "common_name": "Fasciated Antshrike",
+      "scientific_name": "Cymbilaimus lineatus",
+      "sample_windows": 20,
+      "skipped_windows": 14
+    },
+    {
+      "common_name": "Golden-crowned Spadebill",
+      "scientific_name": "Platyrinchus coronatus",
+      "sample_windows": 4,
+      "skipped_windows": 3
+    },
+    {
+      "common_name": "Grey-headed Tanager",
+      "scientific_name": "Eucometis penicillata",
+      "sample_windows": 75,
+      "skipped_windows": 0
+    },
+    {
+      "common_name": "Northern Barred Woodcreeper",
+      "scientific_name": "Dendrocolaptes sanctithomae",
+      "sample_windows": 63,
+      "skipped_windows": 0
+    },
+    {
+      "common_name": "Olivaceous Flatbill",
+      "scientific_name": "Rhynchocyclus olivaceus",
+      "sample_windows": 28,
+      "skipped_windows": 43
+    },
+    {
+      "common_name": "Plain Xenops",
+      "scientific_name": "Xenops minutus",
+      "sample_windows": 35,
+      "skipped_windows": 0
+    },
+    {
+      "common_name": "Plain-brown Woodcreeper",
+      "scientific_name": "Dendrocincla fuliginosa",
+      "sample_windows": 32,
+      "skipped_windows": 2
+    },
+    {
+      "common_name": "Scaly-throated Leaftosser",
+      "scientific_name": "Sclerurus guatemalensis",
+      "sample_windows": 55,
+      "skipped_windows": 2
+    },
+    {
+      "common_name": "Song Wren",
+      "scientific_name": "Cyphorhinus phaeocephalus",
+      "sample_windows": 15,
+      "skipped_windows": 0
+    },
+    {
+      "common_name": "Southern Bentbill",
+      "scientific_name": "Oncostoma olivaceum",
+      "sample_windows": 4,
+      "skipped_windows": 5
+    },
+    {
+      "common_name": "Spot-crowned Antvireo",
+      "scientific_name": "Dysithamnus puncticeps",
+      "sample_windows": 31,
+      "skipped_windows": 7
+    },
+    {
+      "common_name": "Spotted Antbird",
+      "scientific_name": "Hylophylax naevioides",
+      "sample_windows": 10,
+      "skipped_windows": 7
+    },
+    {
+      "common_name": "Streak-chested Antpitta",
+      "scientific_name": "Hylopezus perspicillatus",
+      "sample_windows": 12,
+      "skipped_windows": 26
+    },
+    {
+      "common_name": "Tawny-faced Gnatwren",
+      "scientific_name": "Microbates cinereiventris",
+      "sample_windows": 41,
+      "skipped_windows": 15
+    },
+    {
+      "common_name": "Trilling Gnatwren",
+      "scientific_name": "Ramphocaenus melanurus",
+      "sample_windows": 66,
+      "skipped_windows": 0
+    },
+    {
+      "common_name": "White-breasted Wood Wren",
+      "scientific_name": "Henicorhina leucosticta",
+      "sample_windows": 63,
+      "skipped_windows": 0
+    },
+    {
+      "common_name": "White-flanked Antwren",
+      "scientific_name": "Myrmotherula axillaris",
+      "sample_windows": 20,
+      "skipped_windows": 3
+    },
+    {
+      "common_name": "White-whiskered Puffbird",
+      "scientific_name": "Malacoptila panamensis",
+      "sample_windows": 27,
+      "skipped_windows": 12
+    }
+  ]
+}

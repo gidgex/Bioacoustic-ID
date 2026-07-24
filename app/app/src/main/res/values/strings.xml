@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bioacoustic ID</string>
+    <string name="listen">Listen</string>
+    <string name="stop">Stop</string>
+    <string name="mic_permission_rationale">This app needs microphone access to listen for birds.</string>
+    <string name="grant_permission">Grant microphone access</string>
+    <string name="no_detections_yet">Waiting for a bird…</string>
+    <string name="back">Back</string>
+</resources>

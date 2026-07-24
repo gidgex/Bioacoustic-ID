@@ -1,0 +1,688 @@
+{
+  "files_analyzed": 97,
+  "total_detections": 440,
+  "confidence_threshold": 0.5,
+  "species_totals": {
+    "Black-crowned Antshrike": 194,
+    "Chestnut-backed Antbird": 66,
+    "Brownish Twistwing": 49,
+    "Black-faced Antthrush": 36,
+    "Checker-throated Stipplethroat": 21,
+    "Southern Bentbill": 19,
+    "Bicolored Antbird": 18,
+    "Fasciated Antshrike": 12,
+    "Song Wren": 9,
+    "Golden-crowned Spadebill": 6,
+    "White-whiskered Puffbird": 2,
+    "Spotted Antbird": 2,
+    "Scaly-throated Leaftosser": 2,
+    "Cocoa Woodcreeper": 1,
+    "Plain Xenops": 1,
+    "Streak-chested Antpitta": 1,
+    "Olivaceous Flatbill": 1,
+    "Spot-crowned Antvireo": 0,
+    "Tawny-faced Gnatwren": 0,
+    "Trilling Gnatwren": 0,
+    "Northern Barred Woodcreeper": 0,
+    "Buff-throated Foliage-gleaner": 0,
+    "Plain-brown Woodcreeper": 0,
+    "White-flanked Antwren": 0,
+    "White-breasted Wood Wren": 0,
+    "Grey-headed Tanager": 0
+  },
+  "per_file": [
+    {
+      "filename": "240504_0000.wav",
+      "duration_sec": 144.95,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "240504_0001.wav",
+      "duration_sec": 3.84,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "240504_0002.wav",
+      "duration_sec": 6.71,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "240504_0003.wav",
+      "duration_sec": 8.39,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "240504_0004.wav",
+      "duration_sec": 8.65,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "240504_0005.wav",
+      "duration_sec": 3.34,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "240504_0006.wav",
+      "duration_sec": 11.91,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "240504_0007.wav",
+      "duration_sec": 95.19,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "240504_0008.wav",
+      "duration_sec": 217.03,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0009.wav",
+      "duration_sec": 169.04,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0010.wav",
+      "duration_sec": 52.64,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0011.wav",
+      "duration_sec": 1.54,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0012.wav",
+      "duration_sec": 617.67,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0013.wav",
+      "duration_sec": 540.97,
+      "detections": 3,
+      "species_max_conf": {
+        "Black-faced Antthrush": 0.6853,
+        "Streak-chested Antpitta": 0.5181
+      }
+    },
+    {
+      "filename": "RIG   _0014.wav",
+      "duration_sec": 875.02,
+      "detections": 64,
+      "species_max_conf": {
+        "Brownish Twistwing": 0.9997,
+        "Black-faced Antthrush": 0.9379
+      }
+    },
+    {
+      "filename": "RIG   _0015.wav",
+      "duration_sec": 275.38,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0016.wav",
+      "duration_sec": 31.63,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0017.wav",
+      "duration_sec": 29.96,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0018.wav",
+      "duration_sec": 111.52,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0019.wav",
+      "duration_sec": 52.56,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0020.wav",
+      "duration_sec": 14.16,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0021.wav",
+      "duration_sec": 183.9,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0022.wav",
+      "duration_sec": 41.38,
+      "detections": 1,
+      "species_max_conf": {
+        "Black-crowned Antshrike": 0.6758
+      }
+    },
+    {
+      "filename": "RIG   _0023.wav",
+      "duration_sec": 114.08,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0024.wav",
+      "duration_sec": 26.72,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0025.wav",
+      "duration_sec": 68.31,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0026.wav",
+      "duration_sec": 147.12,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0027.wav",
+      "duration_sec": 140.23,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0028.wav",
+      "duration_sec": 34.56,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0029.wav",
+      "duration_sec": 64.21,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0030.wav",
+      "duration_sec": 125.28,
+      "detections": 7,
+      "species_max_conf": {
+        "Song Wren": 0.9955
+      }
+    },
+    {
+      "filename": "RIG   _0031.wav",
+      "duration_sec": 113.32,
+      "detections": 1,
+      "species_max_conf": {
+        "Song Wren": 0.9975
+      }
+    },
+    {
+      "filename": "RIG   _0032.wav",
+      "duration_sec": 130.46,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0033.wav",
+      "duration_sec": 34.32,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0034.wav",
+      "duration_sec": 270.89,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0035.wav",
+      "duration_sec": 56.4,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0036.wav",
+      "duration_sec": 502.67,
+      "detections": 3,
+      "species_max_conf": {
+        "Checker-throated Stipplethroat": 0.9064
+      }
+    },
+    {
+      "filename": "RIG   _0037.wav",
+      "duration_sec": 153.81,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0038.wav",
+      "duration_sec": 1034.19,
+      "detections": 147,
+      "species_max_conf": {
+        "Black-crowned Antshrike": 0.9993,
+        "Checker-throated Stipplethroat": 0.6137
+      }
+    },
+    {
+      "filename": "RIG   _0039.wav",
+      "duration_sec": 86.7,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0040.wav",
+      "duration_sec": 71.13,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0041.wav",
+      "duration_sec": 213.84,
+      "detections": 1,
+      "species_max_conf": {
+        "Song Wren": 0.9785
+      }
+    },
+    {
+      "filename": "RIG   _0042.wav",
+      "duration_sec": 182.96,
+      "detections": 6,
+      "species_max_conf": {
+        "Southern Bentbill": 0.8833,
+        "Cocoa Woodcreeper": 0.7281
+      }
+    },
+    {
+      "filename": "RIG   _0043.wav",
+      "duration_sec": 30.01,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0044.wav",
+      "duration_sec": 3.55,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0045.wav",
+      "duration_sec": 41.53,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0046.wav",
+      "duration_sec": 457.98,
+      "detections": 7,
+      "species_max_conf": {
+        "Southern Bentbill": 0.9501
+      }
+    },
+    {
+      "filename": "RIG   _0047.wav",
+      "duration_sec": 23.28,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0048.wav",
+      "duration_sec": 248.29,
+      "detections": 2,
+      "species_max_conf": {
+        "Scaly-throated Leaftosser": 0.9773
+      }
+    },
+    {
+      "filename": "RIG   _0049.wav",
+      "duration_sec": 116.74,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0050.wav",
+      "duration_sec": 7.13,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0051.wav",
+      "duration_sec": 100.96,
+      "detections": 2,
+      "species_max_conf": {
+        "Southern Bentbill": 0.8957
+      }
+    },
+    {
+      "filename": "RIG   _0052.wav",
+      "duration_sec": 1138.73,
+      "detections": 4,
+      "species_max_conf": {
+        "Southern Bentbill": 0.7841
+      }
+    },
+    {
+      "filename": "RIG   _0053.wav",
+      "duration_sec": 807.89,
+      "detections": 8,
+      "species_max_conf": {
+        "Golden-crowned Spadebill": 0.9361,
+        "Southern Bentbill": 0.7087,
+        "Black-crowned Antshrike": 0.6169,
+        "White-whiskered Puffbird": 0.5781,
+        "Checker-throated Stipplethroat": 0.5161
+      }
+    },
+    {
+      "filename": "RIG   _0054.wav",
+      "duration_sec": 20.22,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0055.wav",
+      "duration_sec": 269.71,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0056.wav",
+      "duration_sec": 1.28,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0057.wav",
+      "duration_sec": 86.23,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0058.wav",
+      "duration_sec": 1055.01,
+      "detections": 2,
+      "species_max_conf": {
+        "Golden-crowned Spadebill": 0.8702
+      }
+    },
+    {
+      "filename": "RIG   _0059.wav",
+      "duration_sec": 72.1,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0060.wav",
+      "duration_sec": 254.62,
+      "detections": 1,
+      "species_max_conf": {
+        "Black-faced Antthrush": 0.5107
+      }
+    },
+    {
+      "filename": "RIG   _0061.wav",
+      "duration_sec": 349.34,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0062.wav",
+      "duration_sec": 225.93,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0063.wav",
+      "duration_sec": 354.64,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0064.wav",
+      "duration_sec": 85.45,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0065.wav",
+      "duration_sec": 724.32,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0066.wav",
+      "duration_sec": 13.77,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0067.wav",
+      "duration_sec": 110.5,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0068.wav",
+      "duration_sec": 130.01,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0069.wav",
+      "duration_sec": 43.15,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0070.wav",
+      "duration_sec": 398.32,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0071.wav",
+      "duration_sec": 146.89,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0072.wav",
+      "duration_sec": 110.86,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0073.wav",
+      "duration_sec": 496.17,
+      "detections": 1,
+      "species_max_conf": {
+        "Spotted Antbird": 0.6425
+      }
+    },
+    {
+      "filename": "RIG   _0074.wav",
+      "duration_sec": 412.08,
+      "detections": 6,
+      "species_max_conf": {
+        "Bicolored Antbird": 0.8518,
+        "Checker-throated Stipplethroat": 0.6952,
+        "Spotted Antbird": 0.6388
+      }
+    },
+    {
+      "filename": "RIG   _0075.wav",
+      "duration_sec": 614.24,
+      "detections": 51,
+      "species_max_conf": {
+        "Bicolored Antbird": 0.9968,
+        "Chestnut-backed Antbird": 0.9875,
+        "Checker-throated Stipplethroat": 0.8735,
+        "Olivaceous Flatbill": 0.537
+      }
+    },
+    {
+      "filename": "RIG   _0076.wav",
+      "duration_sec": 1009.71,
+      "detections": 41,
+      "species_max_conf": {
+        "Chestnut-backed Antbird": 0.9938,
+        "Black-crowned Antshrike": 0.8903,
+        "Checker-throated Stipplethroat": 0.6143
+      }
+    },
+    {
+      "filename": "RIG   _0077.wav",
+      "duration_sec": 85.92,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0078.wav",
+      "duration_sec": 611.34,
+      "detections": 8,
+      "species_max_conf": {
+        "Checker-throated Stipplethroat": 0.9382
+      }
+    },
+    {
+      "filename": "RIG   _0079.wav",
+      "duration_sec": 477.88,
+      "detections": 20,
+      "species_max_conf": {
+        "Black-crowned Antshrike": 0.9863
+      }
+    },
+    {
+      "filename": "RIG   _0080.wav",
+      "duration_sec": 647.03,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0081.wav",
+      "duration_sec": 124.87,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0082.wav",
+      "duration_sec": 96.0,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0083.wav",
+      "duration_sec": 1190.45,
+      "detections": 13,
+      "species_max_conf": {
+        "Fasciated Antshrike": 0.9691,
+        "White-whiskered Puffbird": 0.7957
+      }
+    },
+    {
+      "filename": "RIG   _0084.wav",
+      "duration_sec": 242.83,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0085.wav",
+      "duration_sec": 10.48,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0086.wav",
+      "duration_sec": 694.2,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0087.wav",
+      "duration_sec": 2.22,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0088.wav",
+      "duration_sec": 65.36,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0089.wav",
+      "duration_sec": 671.11,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0090.wav",
+      "duration_sec": 371.2,
+      "detections": 15,
+      "species_max_conf": {
+        "Black-faced Antthrush": 0.9387
+      }
+    },
+    {
+      "filename": "RIG   _0091.wav",
+      "duration_sec": 76.28,
+      "detections": 3,
+      "species_max_conf": {
+        "Black-faced Antthrush": 0.9867
+      }
+    },
+    {
+      "filename": "RIG   _0092.wav",
+      "duration_sec": 138.58,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0093.wav",
+      "duration_sec": 330.19,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0094.wav",
+      "duration_sec": 162.43,
+      "detections": 0,
+      "species_max_conf": {}
+    },
+    {
+      "filename": "RIG   _0095.wav",
+      "duration_sec": 285.0,
+      "detections": 20,
+      "species_max_conf": {
+        "Black-crowned Antshrike": 0.9882,
+        "Plain Xenops": 0.5361
+      }
+    },
+    {
+      "filename": "RIG   _0096.wav",
+      "duration_sec": 513.38,
+      "detections": 3,
+      "species_max_conf": {
+        "Checker-throated Stipplethroat": 0.9767
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!--
+        Mystical mark for Bioacoustic ID:
+          - gold crescent moon, opening to the right
+          - cream feather nestled in the open part
+          - three small gold stars scattered within the safe-content circle
+        Adaptive-icon guidance: the central 66dp circle is the only area
+        guaranteed to be visible on circular/squircle masks; everything is
+        positioned inside that radius.
+    -->
+
+    <!-- Moon outer disc (gold). -->
+    <path
+        android:fillColor="#D9A441"
+        android:pathData="M54,26 A28,28 0 1,1 54,82 A28,28 0 1,1 54,26 Z" />
+
+    <!-- Moon bite (background green), giving a crescent opening to the right. -->
+    <path
+        android:fillColor="#1B3A2E"
+        android:pathData="M68,28 A26,26 0 1,1 68,80 A26,26 0 1,1 68,28 Z" />
+
+    <!-- Feather body, cream, curved teardrop nestled in the crescent opening. -->
+    <path
+        android:fillColor="#F6F1E0"
+        android:pathData="M70,38 C78,46 78,60 68,74 C62,72 58,64 56,56 C56,48 60,42 66,38 C68,37 69,37 70,38 Z" />
+
+    <!-- Feather rib (gold sliver) for a bit of detail. -->
+    <path
+        android:fillColor="#D9A441"
+        android:pathData="M69,38 C67,48 66,58 65,74 L67,74 C68,58 69,48 70,38 Z" />
+
+    <!-- Three small mystical stars, all inside the 33-unit safe radius. -->
+    <path
+        android:fillColor="#D9A441"
+        android:pathData="M30,36 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0 Z" />
+    <path
+        android:fillColor="#D9A441"
+        android:pathData="M80,30 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0 Z" />
+    <path
+        android:fillColor="#D9A441"
+        android:pathData="M28,78 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0 Z" />
+</vector>
